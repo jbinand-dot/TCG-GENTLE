@@ -3,8 +3,8 @@
   "short_name": "TCG",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#6f9a1e",
-  "theme_color": "#6f9a1e",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "img/M8PatchWhite.ico",
